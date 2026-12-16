@@ -87,7 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
 
     <div class="login-left-content" style="font-size:12.5px;color:#93c5fd;border-top:1px solid rgba(255,255,255,0.12);padding-top:16px;">
-      Program Studi Ilmu Komputer &amp; Pendidikan Ilmu Komputer &bull; FPMIPA UPI &bull; 33 Entitas Basis Data Terintegrasi
+      Program Studi Ilmu Komputer &amp; Pendidikan Ilmu Komputer &bull; FPMIPA UPI &bull; Basis Data Terintegrasi
     </div>
   </div>
 
@@ -131,7 +131,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
       <div class="login-help-box">
         <div style="font-weight:700;color:var(--navy);margin-bottom:4px;">Informasi Bantuan Login (Password: <code>simpati123</code>)</div>
-        <div>Klik salah satu peran untuk mengisi akun demo secara otomatis:</div>
+        <div>Klik salah satu peran untuk mengisi akun secara otomatis:</div>
         <div class="demo-btn-row">
           <button type="button" class="btn btn-outline btn-sm" onclick="fillDemo('admin.prodi')">Admin Prodi</button>
           <button type="button" class="btn btn-outline btn-sm" onclick="fillDemo('munir')">Dosen (Prof. Munir)</button>
