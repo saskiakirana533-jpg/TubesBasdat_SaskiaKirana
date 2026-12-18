@@ -2,7 +2,6 @@
 -- SIMPATI UPI - Views, Triggers, dan Stored Procedures
 -- ============================================================================
 
-USE `db_simpati_upi`;
 
 DROP VIEW IF EXISTS `v_profil_lengkap_dosen`;
 DROP VIEW IF EXISTS `v_rekap_bimbingan_dosen`;
